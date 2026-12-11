@@ -1,0 +1,206 @@
+:root {
+    color-scheme: light;
+    --navy: #173047;
+    --deep-blue: #0d2033;
+    --blue: #28627a;
+    --sky: #f2f6f8;
+    --pale-blue: #e8f0f4;
+    --muted-blue: #526779;
+    --line-blue: #cbd8df;
+}
+
+body {
+    background-color: var(--sky);
+    color: var(--navy);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--deep-blue);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.hero-section {
+    min-height: 80vh;
+    padding: 5rem 1rem;
+    background:
+        linear-gradient(rgba(10, 35, 62, 0.64), rgba(10, 35, 62, 0.64)),
+        url("../image/courses/pic1.jpg") center / cover no-repeat;
+}
+
+.hero-section h1,
+.hero-section p {
+    color: #fff;
+}
+
+.hero-section h1 {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.btn-warning {
+    --bs-btn-color: #102947;
+    --bs-btn-bg: #e5c779;
+    --bs-btn-border-color: #e5c779;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #28627a;
+    --bs-btn-hover-border-color: #28627a;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #17365d;
+    --bs-btn-active-border-color: #17365d;
+}
+
+.btn-outline-light {
+    --bs-btn-color: #fff;
+    --bs-btn-border-color: rgba(255, 255, 255, 0.85);
+    --bs-btn-hover-color: var(--deep-blue);
+    --bs-btn-hover-bg: #fff;
+    --bs-btn-hover-border-color: #fff;
+}
+
+section>.text-center {
+    max-width: 780px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.container-fluid#courses {
+    padding-right: max(1rem, calc((100vw - 1320px) / 2));
+    padding-left: max(1rem, calc((100vw - 1320px) / 2));
+    color: #f2f6f8;
+    background-color: var(--deep-blue);
+}
+
+.container-fluid#courses h2 {
+    color: #fff;
+}
+
+.cole {
+    height: 100%;
+    padding: 1.5rem;
+    color: var(--navy);
+    text-align: center;
+    background-color: #fff;
+    border: 1px solid var(--line-blue);
+    border-radius: 1rem;
+    box-shadow: 0 0.4rem 1.2rem rgba(23, 54, 93, 0.08);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.cole h3,
+.cole h4,
+.cole h2 {
+    color: var(--deep-blue);
+}
+
+.cole .text-primary {
+    color: var(--blue) !important;
+    letter-spacing: 0.08em;
+}
+
+.cole p:last-child {
+    margin-bottom: 0;
+}
+
+.card {
+    height: 100%;
+    overflow: hidden;
+    color: var(--navy);
+    text-align: left;
+    background-color: #fff;
+    border: 1px solid var(--line-blue);
+    border-radius: 1rem;
+    box-shadow: 0 0.4rem 1.2rem rgba(23, 54, 93, 0.1);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.cole:hover,
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(23, 54, 93, 0.16);
+}
+
+.card-img-top.course-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem;
+}
+
+.card-title,
+.card h5 {
+    color: var(--deep-blue);
+}
+
+.card .text-body-secondary {
+    color: var(--muted-blue) !important;
+}
+
+.card ol {
+    padding-left: 1.25rem;
+}
+
+.card dl {
+    margin-top: auto;
+    padding-top: 0.75rem;
+}
+
+.card dl dt {
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+}
+
+.course-level {
+    display: inline-block;
+    align-self: flex-start;
+    margin-bottom: 0.75rem;
+    padding: 0.25rem 0.7rem;
+    color: #fff;
+    font-size: 0.75rem;
+
+    text-transform: uppercase;
+    background-color: var(--blue);
+    border-radius: 999px;
+}
+
+.skill-icon {
+    width: 100%;
+    height: 120px;
+    padding: 1rem;
+    object-fit: contain;
+    background-color: var(--pale-blue);
+}
+
+.table {
+    --bs-table-color: var(--navy);
+    --bs-table-bg: #fff;
+    --bs-table-striped-bg: #edf5ff;
+    --bs-table-striped-color: var(--navy);
+    --bs-table-hover-bg: #dcecff;
+    --bs-table-hover-color: var(--deep-blue);
+    border-color: var(--line-blue);
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.table thead th {
+    color: #fff;
+    background-color: var(--navy);
+}
+
+footer {
+    color: #dcecff;
+    background-color: var(--deep-blue);
+    border-color: var(--line-blue) !important;
+}

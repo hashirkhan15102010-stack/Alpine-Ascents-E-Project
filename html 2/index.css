@@ -1,0 +1,107 @@
+.theme-toggle {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    background: var(--accent);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+    border-color: #d6a571;
+    background: #d6a571;
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+}
+
+@media (max-width: 575.98px) {
+    .navbar-brand {
+        margin-right: 8px;
+    }
+
+    .navbar img {
+        width: 108px;
+    }
+
+    .theme-toggle {
+        padding: 7px 8px;
+        font-size: 0.74rem;
+    }
+
+    .navbar-toggler {
+        padding: 6px 8px;
+    }
+}
+
+body[data-theme="dark"] {
+    background: #101820;
+    color: #e8edf0;
+}
+
+body[data-theme="dark"] .navbar {
+    background: #15232d;
+}
+
+body[data-theme="dark"] .navbar .nav-link {
+    color: #e8edf0;
+}
+
+body[data-theme="dark"] .navbar .nav-link:hover,
+body[data-theme="dark"] .navbar .nav-link:focus-visible,
+body[data-theme="dark"] .navbar .nav-link.active {
+    color: #f1c18d;
+}
+
+body[data-theme="dark"] .navbar-toggler {
+    border-color: rgb(255 255 255 / 35%);
+}
+
+body[data-theme="dark"] .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+body[data-theme="dark"] .intro-section,
+body[data-theme="dark"] .gallery-section {
+    background: #101820;
+}
+
+body[data-theme="dark"] .section-heading h2,
+body[data-theme="dark"] .feature-section-light .feature-copy h2 {
+    color: #e8edf0;
+}
+
+body[data-theme="dark"] .intro-copy p,
+body[data-theme="dark"] .feature-section-light .feature-copy > p:not(.section-eyebrow) {
+    color: #c0cbd1;
+}
+
+body[data-theme="dark"] .feature-section-light {
+    background: #182832;
+}
+
+body[data-theme="dark"] .stat-card {
+    border-color: #33434c;
+    background: #182832;
+}
+
+body[data-theme="dark"] .stat-card span {
+    color: #c0cbd1;
+}
+
+body[data-theme="dark"] .table {
+    --bs-table-color: #e8edf0;
+    --bs-table-bg: #182832;
+    --bs-table-striped-color: #e8edf0;
+    --bs-table-striped-bg: #20343f;
+    --bs-table-hover-color: #e8edf0;
+    --bs-table-hover-bg: #29414d;
+    border-color: #33434c;
+}

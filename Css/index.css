@@ -60,7 +60,7 @@ body {
     padding: 10px 12px;
     color: var(--ink);
     font-size: 0.9rem;
-    font-weight: 600;
+    font-weight: 150;
     transition: color 160ms ease;
 }
 
@@ -422,16 +422,21 @@ footer {
 }
 
 .footer-brand {
-    color: #fff;
+    color: #f1c18d;
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 1.5rem;
     font-weight: 600;
     text-decoration: none;
 }
+.last{
+    margin-left: 25px;
+    background-color: #c28c55;
+    border-radius: 1px;
+}
 
 .footer-content p {
-    margin: 8px 0 14px;
-    color: rgb(255 255 255 / 72%);
+    margin: 5px 0 10px;
+    color: orange(255 255 255 / 72%);
 }
 
 .footer-link {

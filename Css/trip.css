@@ -1,0 +1,305 @@
+:root {
+    --navy: #102a43;
+    --blue: #2878b8;
+    --light-blue: #eaf4fb;
+    --text: #243b53;
+    --muted: #627d98;
+}
+
+body {
+    background: #f5f9fc;
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: var(--navy);
+    line-height: 1.25;
+}
+
+p {
+    color: var(--muted);
+}
+
+.hero-section {
+    min-height: 70vh;
+    padding: 5rem 1rem;
+    background: linear-gradient(rgba(10, 35, 62, .78), rgba(10, 35, 62, .78)),
+        url("../image/trip/hero\ sectio.jpg") center / cover no-repeat;
+    text-align: center;
+}
+
+.hero-section h1,
+.hero-section p {
+    color: #fff;
+}
+
+.hero-section h1 {
+    max-width: 850px;
+    margin: 0 auto 1rem;
+}
+
+.hero-section .lead {
+    max-width: 720px;
+    margin: 0 auto 1rem;
+}
+
+.btn-warning {
+    border-color: var(--blue);
+    background-color: var(--blue);
+    color: #fff;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+    border-color: var(--navy);
+    background-color: var(--navy);
+    color: #fff;
+}
+
+section {
+    scroll-margin-top: 1rem;
+}
+
+section > .text-center {
+    margin-bottom: 2rem !important;
+}
+
+.card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #d6e5f0;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(16, 42, 67, .06);
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-title {
+    color: var(--navy);
+}
+
+.card-text,
+.card-body > p {
+    color: var(--muted);
+}
+
+.course-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.course-level {
+    display: inline-block;
+    margin-bottom: .65rem;
+    padding: .2rem .65rem;
+    border-radius: 20px;
+    background: var(--light-blue);
+    color: var(--blue);
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.card dl {
+    color: var(--muted);
+}
+
+#trips {
+    background: var(--light-blue);
+}
+
+#trips > .text-center p {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.stats-section .row > div {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.stats-section h3 {
+    color: var(--blue);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.stats-section p {
+    margin-bottom: 0;
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+
+.skill-icon {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+table {
+    color: var(--text) !important;
+}
+
+.table {
+    --bs-table-bg: #fff;
+    --bs-table-striped-bg: #eef6fb;
+    --bs-table-hover-bg: #e2f0f9;
+    border-color: #d6e5f0;
+}
+
+.list-group {
+    height: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(16, 42, 67, .06);
+}
+
+.list-group-item-heading {
+    margin: 0;
+    padding: 1rem;
+    background: var(--navy);
+    color: #fff;
+    font-size: 1.15rem;
+}
+
+.list-group-item {
+    border-color: #d6e5f0;
+    color: var(--text);
+}
+
+.how-it-works {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 2rem 1.5rem !important;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #102a43, #174a70);
+}
+
+.how-it-works > .text-center {
+    margin-bottom: 1.25rem !important;
+}
+
+.how-it-works h4,
+.how-it-works h3 {
+    color: #fff;
+}
+
+.how-it-works h4 {
+    margin-bottom: .35rem;
+    color: #8fd3ff;
+    font-size: .9rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.how-it-works > .text-center h3 {
+    margin-bottom: 0;
+    font-size: 1.45rem;
+}
+
+.how-it-works .row {
+    counter-reset: steps;
+}
+
+.step-card {
+    position: relative;
+    border-color: #c9e6f7;
+    border-radius: 10px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.step-card::before {
+    position: absolute;
+    z-index: 1;
+    top: .55rem;
+    left: .55rem;
+    display: grid;
+    width: 1.75rem;
+    height: 1.75rem;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--navy);
+    color: #fff;
+    content: "0" counter(steps);
+    counter-increment: steps;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.step-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .18);
+}
+
+.step-card .skill-icon {
+    height: 95px;
+}
+
+.step-card .card-body {
+    padding: .8rem 1rem 1rem;
+}
+
+.step-card .card-title {
+    margin-bottom: .3rem;
+    font-size: 1.05rem;
+}
+
+.step-card .card-text {
+    margin-bottom: 0;
+    font-size: .88rem;
+    line-height: 1.45;
+}
+
+@media (max-width: 767.98px) {
+    .hero-section {
+        min-height: 60vh;
+        padding: 4rem 1rem;
+    }
+
+    .hero-section h1 {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    section.container,
+    #trips {
+        padding-top: 2.5rem !important;
+        padding-bottom: 2.5rem !important;
+    }
+
+    .course-image {
+        height: 200px;
+    }
+
+    .stats-section .row > div {
+        width: 50%;
+    }
+
+    .table {
+        min-width: 540px;
+    }
+
+    .season-table {
+        overflow-x: auto;
+    }
+
+}
+
+@media (max-width: 575.98px) {
+    section.container.how-it-works {
+        padding: 1.5rem 1rem !important;
+    }
+
+    .how-it-works > .text-center h3 {
+        font-size: 1.2rem;
+    }
+}
